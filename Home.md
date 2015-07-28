@@ -2,45 +2,72 @@
 Ferramentas e atalhos úteis para o uso cotidiano no ambiente Linux (com distribuições Debian ou derivados).
 
 ## Pacotes de Programas para instalação
+Todos os pacotes a seguir contém apenas programas opcionais, nada será instalado ou modificado sem sua permissão.
 
-#### inst-studio
-* Pacote de programas para Estúdio
+***Pacote de programas para Estúdio***
 
-#### inst-game
-* Pacote de programas para Jogos
+    inst-studio
 
-#### inst-serv
-* Pacote de programas para Servidores Web
 
-#### inst-dev
-* Pacote de programas para Desenvolvedores
+***Pacote de programas para Jogos***
 
-#### inst-sec
-* Pacote de programas para Segurança
+    inst-game
 
-#### inst-elet
-* Pacote de programas para Eletrônica e Engenharia
 
-#### inst-home
-* Pacote de programas para Casa
+***Pacote de programas para Servidores Web***
+
+    inst-serv
+
+
+***Pacote de programas para Desenvolvedores***
+
+    inst-dev
+
+
+***Pacote de programas para Segurança***
+
+    inst-sec
+
+
+***Pacote de programas para Eletrônica e Engenharia***
+
+    inst-elet
+
+
+***Pacote de programas para Casa***
+
+    inst-home
 
 
 ## Ferramentas
 
-#### atual
-* Atualiza o sistema (Incluindo atualizações de segurança)
+***Atualizar o sistema (Incluindo atualizações de segurança)***
 
-#### atual-dist
-* Atualiza sua distribuição para a versão mais recente
+    atual
 
-#### info
-* Informações sobre sua máquina e o sistema operacional
 
-#### config-serv
-* Configure seu servidor web da maneira correta
+***Atualizar sua distribuição para a versão mais recente***
+
+    atual-dist
+
+
+***Informações sobre sua máquina e o sistema operacional***
+
+    info
+
+
+***Configurar seu servidor web da maneira correta***
+
+    config-serv
 
 
 ## Outras
 
-#### exit
-* Fechar Programa
+***Exibe todas as opções de comandos do Nuxtool***
+
+    ajuda
+
+
+***Fechar o Programa***
+
+    exit
