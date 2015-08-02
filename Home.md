@@ -34,6 +34,7 @@ Todos os pacotes a seguir contém apenas programas opcionais, nada será instala
     inst-home
 
 
+
 ## Ferramentas
 
 ***Atualizar o sistema (Incluindo atualizações de segurança)***
@@ -84,6 +85,12 @@ Todos os pacotes a seguir contém apenas programas opcionais, nada será instala
 ***Backup de pastas e arquivos***
 
     bkp
+
+
+***Correção completa de erros do sistema***
+
+    corrigir
+
 
 
 ## Outras
