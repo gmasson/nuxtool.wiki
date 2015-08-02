@@ -1,4 +1,4 @@
-## Bem Vindo á Documentação NuxTool
+## Bem Vindo á Documentação NuxTool 1.0
 Ferramentas e atalhos úteis para o uso cotidiano no ambiente Linux (com distribuições Debian ou derivados).
 
 ## Pacotes de Programas para instalação
@@ -22,11 +22,6 @@ Todos os pacotes a seguir contém apenas programas opcionais, nada será instala
 ***Pacote de programas para Desenvolvedores***
 
     inst-dev
-
-
-***Pacote de programas para Segurança***
-
-    inst-sec
 
 
 ***Pacote de programas para Eletrônica e Engenharia***
@@ -56,9 +51,39 @@ Todos os pacotes a seguir contém apenas programas opcionais, nada será instala
     info
 
 
-***Configurar seu servidor web da maneira correta***
+***Informações sobre seu Processador***
 
-    config-serv
+    info-cpu
+
+
+***Informações sobre sua Rede***
+
+    info-rede
+
+
+***Informações sobre sua Memória***
+
+    info-memo
+
+
+***Informações sobre seus Usuários Logados***
+
+    info-user
+
+
+***Informações sobre seu(s) HD(s)***
+
+    info-hd
+
+
+***Informações sobre os Processos atuais da sua máquina***
+
+    info-proc
+
+
+***Backup de pastas e arquivos***
+
+    bkp
 
 
 ## Outras
